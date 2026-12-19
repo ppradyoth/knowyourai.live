@@ -4,7 +4,6 @@ description: "Trace user content through storage, retrieval, memory, caches and 
 stage: before-first-customer
 builds: [rag, agent-with-memory, chatbot]
 time: "45 min"
-case: meta-ai-whatsapp
 checklist: "Deletion reaches every documented copy of user content, or the product explicitly identifies retained copies and their limits."
 agent_rule: "Trace deletion across databases, vector stores, memory, caches, conversation history, logs and backups. Delete each copy or disclose what remains, and test that deleted canaries cannot be retrieved or recalled."
 review: pending
@@ -14,10 +13,6 @@ updated: 2026-10-15
 ## The risk
 
 Deleting a visible message can leave its contents in retrieval, agent memory or conversation context. The next model call can receive that remaining copy even though the interface says the message is gone. A deletion promise needs to describe all the places your product put the data.
-
-## What happened in production
-
-The case makes a recall check part of verifying what the product's delete action actually removes.
 
 ## The fix
 

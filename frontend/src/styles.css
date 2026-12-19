@@ -1805,6 +1805,7 @@ a:hover > .hm-more, a.hm-more:hover { transform: translateX(4px); }
 .hm-term-tabs button { position: relative; width: auto; padding: 7px 11px; border: 0; border-radius: 8px; background: transparent; color: #8b93a3; font: 500 11.5px "IBM Plex Mono", monospace; cursor: pointer; white-space: nowrap; transition: color 0.2s, background-color 0.2s; }
 .hm-term-tabs button:hover { color: #e5e7eb; }
 .hm-term-tabs button.is-active { background: rgba(96, 165, 250, 0.14); color: #bfdbfe; }
+.hm-term-label, .terminal-label { color: #6b7280; font-style: italic; }
 .hm-term-body { margin: 0; padding: 20px; height: 300px; overflow: auto; font: 12.5px/1.75 "IBM Plex Mono", ui-monospace, monospace; color: #e5e7eb; white-space: pre; }
 .hm-term-prompt { color: #60a5fa; }
 .hm-term-cursor { display: inline-block; width: 7px; height: 14px; margin-left: 2px; vertical-align: -2px; background: #60a5fa; animation: kn-pulse 1s steps(2, end) infinite; }
