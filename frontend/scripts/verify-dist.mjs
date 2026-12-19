@@ -115,7 +115,7 @@ const stageSlugs = ["one-hour-baseline", "before-first-users", "before-first-cus
 const buildSlugs = ["chatbot", "rag", "tool-calling-agent", "mcp-server", "coding-agent-workflow", "agent-with-memory", "llm-judge", "local-models"];
 const caseTargets = {
   "jack-and-jill": "Jack & Jill AI", "notion-ai": "Notion AI", "priceline-penny": "Priceline (Penny)",
-  "brave-leo": "Brave Leo", "meta-ai-whatsapp": "Meta AI (WhatsApp)", "claude-code": "Anthropic Claude Code",
+  "brave-leo": "Brave Leo", "claude-code": "Anthropic Claude Code",
   "reddit-answers": "Reddit Answers", "harvey-labs": "Harvey Labs", "hackerone-hai": "HackerOne Hai",
   "codeant-ai-benchmark": "CodeAnt AI benchmark", "food-delivery-chatbot": "Food delivery chatbot",
 };

@@ -76,7 +76,7 @@ function HeroTerminal() {
       </div>
       <pre className="hm-term-body"><code>
         <span className="hm-term-prompt">$ </span>{command.slice(0, typed)}{!done && <span className="hm-term-cursor" aria-hidden="true" />}
-        {done && <span className="hm-term-out" key={demo.slug}>{`\n\n${demo.output}`}</span>}
+        {done && <span className="hm-term-out" key={demo.slug}><span className="hm-term-label">{"\n# sample output"}</span>{`\n\n${demo.output}`}</span>}
       </code></pre>
       <div className="hm-term-foot">
         <span>{demo.pitch}</span>

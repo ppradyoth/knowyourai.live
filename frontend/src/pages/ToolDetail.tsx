@@ -12,7 +12,7 @@ function Terminal({ command, output }: { command: string; output?: string }) {
         <span className="terminal-dots" aria-hidden="true"><i /><i /><i /></span>
         <CopyButton text={command} />
       </div>
-      <pre className="terminal-body"><code>{command.split("\n").map((line) => `$ ${line}`).join("\n")}{output && <span className="terminal-output">{`\n\n${output}`}</span>}</code></pre>
+      <pre className="terminal-body"><code>{command.split("\n").map((line) => `$ ${line}`).join("\n")}{output && <span className="terminal-output"><span className="terminal-label">{"\n# sample output"}</span>{`\n\n${output}`}</span>}</code></pre>
     </div>
   );
 }

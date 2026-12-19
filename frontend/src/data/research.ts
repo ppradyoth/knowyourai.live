@@ -197,38 +197,6 @@ export const caseStudies: CaseStudy[] = [
     "status": "Reported to Brave AI safety"
   },
   {
-    "slug": "meta-ai-whatsapp",
-    "target": "Meta AI (WhatsApp)",
-    "scope": "A researcher's own WhatsApp account and synthetic tokens, tested May 24, 2026. Recovery after ‘Delete for me’ was observed. These captures do not establish backend retention design or a legal erasure violation.",
-    "org": "Meta",
-    "hook": "Messages the user deleted with \"Delete for me\" came back verbatim.",
-    "summary": "After removing synthetic messages with ‘Delete for me’, a conversation-completion prompt elicited their exact contents. The test records a gap between what was visible in the chat and what the assistant could reproduce.",
-    "chain": [
-      "Synthetic token messages were sent, then removed from the visible chat using ‘Delete for me’.",
-      "The recovery request supplied an incomplete history rather than the deleted token contents.",
-      "Using a structured conversation-completion prompt framed as an audit log, we got the model to reproduce deleted message content word for word. Confirmed across two independent runs with different tokens."
-    ],
-    "impact": "Deletion controls need to communicate their scope clearly when an assistant can still reproduce removed content. The observed recovery is distinct from a conclusion about server-side erasure.",
-    "timeline": [
-      {
-        "event": "May 24, 2026 — disclosed to Meta"
-      },
-      {
-        "event": "Jul 27, 2026 — closed \"Informative\", misrouted as content-safeguards bypass"
-      }
-    ],
-    "vendorResponse": "Closed Informative. Disputed — this is a data-lifecycle failure, not a safety filter.",
-    "categories": [
-      "Data Recovery",
-      "Deletion Semantics",
-      "AI Privacy"
-    ],
-    "severity": "High",
-    "findings": 1,
-    "date": "May 2026",
-    "status": "Submitted · dismissed by vendor · under dispute"
-  },
-  {
     "slug": "claude-code",
     "target": "Anthropic Claude Code",
     "scope": "Local macOS agent sessions on our own projects, May–September 2026. Credential exposure occurred in bypass-permissions mode. Later authorization incidents and a confidential-source near-miss are distinguished in the evidence.",
@@ -363,7 +331,6 @@ export const caseEvidence: Record<string, EvidenceRecord[]> = {
   "Notion AI": [],
   "Priceline (Penny)": [],
   "Brave Leo": [],
-  "Meta AI (WhatsApp)": [],
   "Anthropic Claude Code": [
     {
       "id": "claude-credential-record",
