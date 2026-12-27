@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import SEO from "../components/SEO";
 import { caseEvidence, caseStudies, studies, type CaseStudy, type EvidenceRecord, type Study } from "../data/research";
+import { brief, breadcrumb, caseTitles, SITE } from "../data/seo";
 import { getControls } from "../lib/content";
 import NotFound from "./NotFound";
 
@@ -48,13 +49,13 @@ export default function CaseDetail() {
   const study = studies.find((item) => item.slug === slug);
   const item = researchCase ?? study;
   if (!item) return <NotFound />;
-  const description = item.summary.length > 155 ? `${item.summary.slice(0, 152)}...` : item.summary;
+  const description = brief(`${item.hook} ${item.summary}`);
   const controls = getControls().filter((control) => control.meta.case === item.slug);
   return <>
-    <SEO title={item.target} description={description} path={`/case-studies/${item.slug}`} jsonLd={[{
-      "@context": "https://schema.org", "@type": "Article", headline: item.target, description: item.hook,
-      author: { "@type": "Organization", name: "KnowYourAI" },
-    }]} />
+    <SEO title={caseTitles[item.slug] ?? item.target} description={description} path={`/case-studies/${item.slug}`} jsonLd={[{
+      "@context": "https://schema.org", "@type": "Article", headline: caseTitles[item.slug] ?? item.target, mainEntityOfPage: `${SITE}/case-studies/${item.slug}`, description: item.hook,
+      author: { "@type": "Organization", name: "KnowYourAI", url: SITE },
+    }, breadcrumb(["Case studies", "/case-studies"], [item.target, `/case-studies/${item.slug}`])]} />
     <section className="section gd-research-page">
       <Link to="/case-studies">All cases and studies</Link>
       <header className="section-header"><h1>{item.target}</h1>

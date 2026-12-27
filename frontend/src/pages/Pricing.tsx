@@ -6,7 +6,7 @@ import SEO from "../components/SEO";
 export default function Pricing() {
   return (
     <>
-      <SEO title="Pricing" description="IntentScan and IntentEnforce are free. Sign in, add your own Claude or Gemini API key, and run them on your AI system." path="/pricing" />
+      <SEO title="Pricing: free AI security testing" description="IntentScan and IntentEnforce are free. Sign in, add your own Claude or Gemini API key, and run them on your AI system." path="/pricing" />
       <Section
         eyebrow="Pricing"
         title="Free. Bring your own model key."

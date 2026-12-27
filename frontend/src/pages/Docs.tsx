@@ -64,7 +64,7 @@ const ciExample = `curl --fail --silent --show-error \\
 export default function Docs() {
   return (
     <>
-      <SEO title="Documentation" description="API integration quickstart for KnowYourAI. Connect your AI endpoint, define behavior boundaries, and run structured scans." path="/docs" />
+      <SEO title="API docs: scan your AI endpoint" description="API integration quickstart for KnowYourAI. Connect your AI endpoint, define behavior boundaries, and run structured scans." path="/docs" />
       <Section
         eyebrow="Docs"
         title="API integration quickstart"

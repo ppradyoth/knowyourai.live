@@ -7,7 +7,7 @@ const tool = toolStages.flatMap((stage) => stage.tools).find((tool) => tool.slug
 
 export default function IntentEnforceLanding() {
   return <>
-    <SEO title="IntentEnforce — hosted intent policy" description={tool.pitch} path="/enforce" />
+    <SEO title="IntentEnforce: a free policy layer for LLM prompts" description={`${tool.pitch} Hosted and free on your own Claude or Gemini key.`} path="/enforce" />
     <Section eyebrow={tool.status} title={tool.name} description={tool.pitch}>
       <p className="paragraph">{tool.problem}</p>
       <ul className="list">{tool.points.map((point) => <li key={point}>{point}</li>)}</ul>

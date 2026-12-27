@@ -39,6 +39,10 @@ const Signup = lazy(() => import("./pages/Signup"));
 const Terms = lazy(() => import("./pages/Terms"));
 const Tools = lazy(() => import("./pages/Tools"));
 const ToolDetail = lazy(() => import("./pages/ToolDetail"));
+const AnswerPage = lazy(() => import("./pages/Answers"));
+const AnswerIndex = lazy(() => import("./pages/Answers").then((page) => ({ default: page.AnswerIndex })));
+const Visitors = lazy(() => import("./pages/Visitors"));
+const TrustMyRepo = lazy(() => import("./pages/TrustMyRepo"));
 const UseCases = lazy(() => import("./pages/UseCases"));
 const Why = lazy(() => import("./pages/Why"));
 const WhyKnowYourAI = lazy(() => import("./pages/WhyKnowYourAI"));
@@ -60,6 +64,9 @@ export default function App() {
           <Route index element={<Home />} />
           <Route path="tools" element={<Tools />} />
           <Route path="tools/:slug" element={<ToolDetail />} />
+          <Route path="answers" element={<AnswerIndex />} />
+          <Route path="answers/:slug" element={<AnswerPage />} />
+          <Route path="trustmyrepo" element={<TrustMyRepo />} />
           <Route path="guide" element={<GuideIndex />} />
           <Route path="checklist" element={<Checklist />} />
           <Route path="agent" element={<Agent />} />
@@ -79,6 +86,7 @@ export default function App() {
           <Route path="intentscan" element={<IntentScanLanding />} />
           <Route path="enforce" element={<IntentEnforceLanding />} />
           <Route element={<AppShell />}>
+            <Route path="visitors" element={<Visitors />} />
             <Route path="login" element={<Login />} />
             <Route path="signup" element={<Signup />} />
             <Route path="dashboard" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />

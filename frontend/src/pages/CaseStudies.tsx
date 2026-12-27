@@ -16,7 +16,7 @@ export default function CaseStudies() {
   }, [hash, navigate]);
 
   return <>
-    <SEO title="Case Studies — AI Security Findings" description={`${caseStudies.length} case studies and ${studies.length} studies from independent AI security research, with disclosure records, vendor responses and evidence limits.`} path="/case-studies" />
+    <SEO title="AI security case studies: real prompt injection" description={`${caseStudies.length} case studies and ${studies.length} studies from independent AI security research, with disclosure records, vendor responses and evidence limits.`} path="/case-studies" />
     <Section eyebrow="Research" title="Where AI systems lose the boundary" description="We test how untrusted text becomes an instruction, a tool call, or a claim people rely on. Every case below records what was observed, what was not established, how it was disclosed, and how the vendor responded." className="hero-section" />
     <Section>
       <div className="gd-research-stats">

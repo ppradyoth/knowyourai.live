@@ -6,7 +6,7 @@ import SEO from "../components/SEO";
 export default function Product() {
   return (
     <>
-      <SEO title="Platform" description="KnowYourAI: Assessment Intelligence for planning, IntentScan for adversarial testing, and IntentEnforce for runtime input policies. Free on your own model key." path="/product" />
+      <SEO title="AI security testing platform, free on your key" description="KnowYourAI: Assessment Intelligence for planning, IntentScan for adversarial testing, and IntentEnforce for runtime input policies. Free on your own model key." path="/product" />
       <Section
         eyebrow="Product"
         title="KnowYourAI Behavior QA Platform"

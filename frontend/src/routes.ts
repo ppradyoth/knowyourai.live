@@ -1,10 +1,11 @@
 import { caseStudies, studies } from "./data/research";
 import { toolStages } from "./data/tools";
+import { answers } from "./data/answers";
 import { getPosts, getControls, getStages, getBuilds } from "./lib/content";
 
 export function publicRoutes(): string[] {
   return [
-    "/", "/intentscan", "/enforce", "/tools", "/case-studies", "/docs", "/research", "/blog", "/services",
+    "/", "/intentscan", "/enforce", "/tools", "/trustmyrepo", "/answers", ...answers.map((item) => `/answers/${item.slug}`), "/case-studies", "/docs", "/research", "/blog", "/services",
     "/how-it-works", "/request", "/pricing", "/assessment", "/about", "/contact",
     "/security", "/ethics", "/terms", "/privacy", "/cookies", "/product",
     "/architecture", "/use-cases", "/why", "/why-knowyourai", "/whats-unique",
@@ -19,6 +20,6 @@ export function publicRoutes(): string[] {
 }
 
 export const appShellRoutes = [
-  "/login", "/signup", "/dashboard", "/account", "/scans", "/scans/**",
+  "/visitors", "/login", "/signup", "/dashboard", "/account", "/scans", "/scans/**",
   "/layers", "/layers/**", "/app/**", "/demo",
 ];

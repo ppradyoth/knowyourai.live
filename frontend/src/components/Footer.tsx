@@ -5,6 +5,7 @@ const footerGroups = [
     title: "For developers",
     links: [
       { to: "/tools", label: "Open-source tools" },
+      { to: "/trustmyrepo", label: "Trust My Repo" },
       { to: "/ctf", label: "AI Security CTF" },
       { to: "/product", label: "Platform" },
       { to: "/intentscan", label: "IntentScan" },
@@ -26,6 +27,7 @@ const footerGroups = [
   {
     title: "Research",
     links: [
+      { to: "/answers", label: "Answers" },
       { to: "/case-studies", label: "Case Studies" },
       { to: "/research", label: "Publications" },
       { to: "/blog", label: "Blog" },

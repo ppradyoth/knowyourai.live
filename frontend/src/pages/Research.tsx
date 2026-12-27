@@ -12,7 +12,7 @@ const linkStyle = { fontSize: "0.9rem", fontWeight: 600, color: "var(--primary)"
 export default function Research() {
   return (
     <>
-      <SEO title="Publications & open source" description="Published AI security research and upstream contributions to the tools that secure AI, including NVIDIA garak, Promptfoo and Presidio." path="/research" />
+      <SEO title="AI security research and open source fixes" description="Published AI security research and upstream contributions to the tools that secure AI, including NVIDIA garak, Promptfoo and Presidio." path="/research" />
       <Section
         eyebrow="Research"
         title="Research beyond the test"

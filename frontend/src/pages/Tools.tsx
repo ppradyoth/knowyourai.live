@@ -18,7 +18,7 @@ export default function Tools() {
 
   return (
     <>
-      <SEO title="Tools" description={`${toolCount} free AI security tools, with commands, research links and clear limits for checking models, testing behavior and controlling tool actions.`} path="/tools" />
+      <SEO title="Free AI security tools for agents and LLM apps" description={`${toolCount} free AI security tools, with commands, research links and clear limits for checking models, testing behavior and controlling tool actions.`} path="/tools" />
       <Section
         eyebrow="For developers"
         title="Every tool, what it proves, and where it stops"

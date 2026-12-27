@@ -5,7 +5,7 @@ export default function Privacy() {
   return (
     <>
       <SEO title="Privacy Policy" description="How KnowYourAI collects, uses, stores, and protects your data." path="/privacy" />
-      <Section eyebrow="Legal" title="Privacy Policy" description="Last updated: June 2026" />
+      <Section eyebrow="Legal" title="Privacy Policy" description="Last updated: December 2026" />
 
       <section className="section">
         <div style={{ maxWidth: "72ch", margin: "0 auto" }} className="prose-legal">
@@ -34,6 +34,7 @@ export default function Privacy() {
         <ul>
           <li><strong>Device and browser information:</strong> Browser type, operating system, device identifiers, and screen resolution</li>
           <li><strong>Log data:</strong> IP addresses, access times, pages viewed, and referring URLs</li>
+          <li><strong>Visit counts:</strong> We count visits ourselves, as daily totals of pages viewed, the site you came from and the type of device. We don't use cookies for this, and the counts don't include your IP address or a profile of you. Your browser keeps one date, so you are counted once a day</li>
           <li><strong>Cookies and similar technologies:</strong> As described in our Cookie Policy</li>
         </ul>
 

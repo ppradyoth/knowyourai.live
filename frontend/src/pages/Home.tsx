@@ -127,6 +127,18 @@ export default function Home() {
 
       <section className="hm-block">
         <header className="hm-head" data-reveal>
+          <p className="eyebrow">Try one now</p>
+          <h2>No signup. Pick one and go.</h2>
+        </header>
+        <div className="hm-bento">
+          <Link to="/trustmyrepo" className="hm-bento-card" data-reveal><p className="eyebrow">10 seconds</p><h3>Grade a repo</h3><p>Paste a public GitHub repo. See if its AI agent setup is safe, graded A to F.</p><span className="hm-more">Grade a repo →</span></Link>
+          <a href="/ctf" className="hm-bento-card" data-reveal style={{ transitionDelay: "70ms" }}><p className="eyebrow">10 minutes</p><h3>Break an AI</h3><p>65 free missions on prompt injection, agents and identity. Practice targets only.</p><span className="hm-more">Play the CTF →</span></a>
+          <a href="/ctf/build-break" className="hm-bento-card" data-reveal style={{ transitionDelay: "140ms" }}><p className="eyebrow">New to AI</p><h3>Learn how it works</h3><p>20 short levels, from one neuron to a full agent. Build each part, then break it.</p><span className="hm-more">Start level 1 →</span></a>
+        </div>
+      </section>
+
+      <section className="hm-block">
+        <header className="hm-head" data-reveal>
           <p className="eyebrow">Three questions</p>
           <h2>Every AI incident starts with something nobody checked.</h2>
           <p>Each tool answers one question, runs in a command or two, and says plainly where it stops.</p>

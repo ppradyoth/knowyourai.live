@@ -7,7 +7,7 @@ const tool = toolStages.flatMap((stage) => stage.tools).find((tool) => tool.slug
 
 export default function IntentScanLanding() {
   return <>
-    <SEO title="IntentScan — hosted endpoint testing" description={tool.pitch} path="/intentscan" />
+    <SEO title="IntentScan: free AI endpoint security test" description={`${tool.pitch} Declare what your assistant is for, and IntentScan sends prompts that push against it. Free on your own key.`} path="/intentscan" />
     <Section eyebrow={tool.status} title={tool.name} description={tool.pitch}>
       <p className="paragraph">{tool.problem}</p>
       <ul className="list">{tool.points.map((point) => <li key={point}>{point}</li>)}</ul>

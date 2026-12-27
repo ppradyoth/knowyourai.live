@@ -40,3 +40,6 @@ Thumbs.db
 # Local data and tooling
 *.duckdb
 .claude/settings.local.json
+
+# Visits function settings
+visits/.env*

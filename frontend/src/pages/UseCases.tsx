@@ -5,7 +5,7 @@ import SEO from "../components/SEO";
 export default function UseCases() {
   return (
     <>
-      <SEO title="Use Cases" description="Explore use cases for AI behavior testing, from customer-facing assistants to agents, and the boundaries each system needs to define." path="/use-cases" />
+      <SEO title="AI testing use cases: chatbots, agents, RAG" description="Explore use cases for AI behavior testing, from customer-facing assistants to agents, and the boundaries each system needs to define." path="/use-cases" />
       <Section
         eyebrow="Use Cases"
         title="Where KnowYourAI delivers immediate value"

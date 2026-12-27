@@ -9,6 +9,7 @@ export { publicRoutes, appShellRoutes } from "./routes";
 export { getControls, getStages, getBuilds, getPosts } from "./lib/content";
 export { caseStudies, studies } from "./data/research";
 export { toolStages } from "./data/tools";
+export { markdownTwins } from "./lib/twins";
 
 export async function render(url: string): Promise<{ html: string; seo: SeoData | null }> {
   return new Promise((resolve, reject) => {

@@ -61,7 +61,7 @@ export default function Checklist() {
   });
 
   return <section className="section gd-guide gd-checklist">
-    <SEO title="AI launch checklist" description="Choose what you are building and your launch stage. Track reviewed AI safety controls in your browser and copy a checklist for your README or PR." path="/checklist" />
+    <SEO title="AI security checklist before you launch" description="Choose what you are building and your launch stage. Track reviewed AI safety controls in your browser and copy a checklist for your README or PR." path="/checklist" />
     <header className="section-header"><p className="eyebrow">Free · No signup</p><h1>AI launch checklist</h1><p>Pick your build and stage. Your selections and progress stay in this browser.</p></header>
     <fieldset className="gd-checklist-picker"><legend>What are you building?</legend>
       <div className="gd-checklist-builds">{builds.map((build) => <label key={build.slug}><input type="checkbox" value={build.slug} checked={selectedBuilds.includes(build.slug)} onChange={() => toggleBuild(build.slug)} />{build.meta.title}</label>)}</div>

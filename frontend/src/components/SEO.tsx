@@ -10,9 +10,9 @@ interface SEOProps {
 }
 
 const SITE = "https://knowyourai.live";
-const DEFAULT_TITLE = "KnowYourAI — Know what your AI does, live";
+const DEFAULT_TITLE = "KnowYourAI: free AI security tools, CTF and red teaming";
 const DEFAULT_DESC =
-  "Open-source AI security tools, hosted testing and enforcement, and hands-on assessments, backed by published research on production AI systems.";
+  "Grade a repo's AI agent setup, practise prompt injection, and test your own AI. Free tools and a free CTF, backed by published research on real products.";
 
 export default function SEO({ title, description, path = "", noindex = false, jsonLd }: SEOProps) {
   const fullTitle = title ? `${title} | KnowYourAI` : DEFAULT_TITLE;
@@ -35,7 +35,7 @@ export default function SEO({ title, description, path = "", noindex = false, js
     };
 
     setMeta("name", "description", desc);
-    setMeta("name", "robots", noindex ? "noindex" : "index, follow");
+    setMeta("name", "robots", noindex ? "noindex" : "index, follow, max-image-preview:large");
     setMeta("property", "og:title", fullTitle);
     setMeta("property", "og:description", desc);
     setMeta("property", "og:url", url);

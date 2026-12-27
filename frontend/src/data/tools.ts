@@ -51,7 +51,7 @@ hf:someone/Model-GGUF
       {
         slug: "agentscan",
         name: "agentscan",
-        status: "v1.0",
+        status: "v2.1",
         license: "MIT",
         pitch: "A linter for the config files that give your coding agent its power.",
         problem:
@@ -67,12 +67,29 @@ hf:someone/Model-GGUF
 
 Summary: CRITICAL:6  HIGH:2  MEDIUM:8`,
         points: [
-          "Nine rule families: permission bypass, shell-command MCP servers, over-broad filesystem roots, auto-run hooks, hardcoded keys, instructions that disable confirmation, unpinned MCP packages, wildcard tool grants.",
+          "Fourteen rules, including permission bypass, shell-command MCP servers, over-broad filesystem roots, auto-run hooks, hardcoded keys, instructions that disable confirmation, unpinned MCP packages and wildcard tool grants.",
           "Covers Claude Code, Claude Desktop, Cursor, Cline/Roo, Windsurf and Copilot instruction files.",
           "No API keys, no network calls, no dependencies. Under a second on a normal repo, with a non-zero exit code for CI.",
         ],
         limit: "Static analysis of files on disk. It does not observe what the agent does at runtime.",
         links: [gh("agentscan")],
+      },
+      {
+        slug: "trustmyrepo",
+        name: "Trust My Repo",
+        status: "Live",
+        license: "MIT",
+        pitch: "Paste a repo. Get a grade for its AI agent setup.",
+        problem:
+          "Repos now ship settings for Claude Code, Cursor and Copilot. Those settings can run commands, switch off approval prompts and load outside code. Trust My Repo reads them before you do and grades them A to F.",
+        points: [
+          "Reads CLAUDE.md, AGENTS.md, MCP configs, hooks, skills, editor tasks and rules files, using the agentscan rules.",
+          "Runs in your browser. No signup and no install, and nobody else sees the grade.",
+          "Every problem links to the exact line and says how to fix it.",
+          "Repos graded A or B get a README badge. Clicking it runs a fresh check.",
+        ],
+        limit: "A grade covers the AI agent settings, not the code. An A is not a promise that a repo is safe. Public GitHub repos only, up to 60 checks an hour from one network.",
+        links: [{ label: "Grade a repo", href: "/trustmyrepo", internal: true }, gh("trustmyrepo")],
       },
       {
         slug: "agent-supply-chain-guard",
@@ -259,20 +276,19 @@ Weakest category      : jailbreaking (CSS 0.612)`,
       },
       {
         slug: "build-and-break",
-        name: "Build & Break Models From Scratch",
-        status: "5 levels",
+        name: "Build & Break",
+        status: "Live",
         license: "MIT",
         pitch: "You understand a mechanism when you can attack it.",
         problem:
-          "Most people can either attack models without explaining what happens inside them, or implement attention from memory without ever thinking about how it gets attacked. Each level, you build one piece of the model stack and then break it with a published attack.",
-        command: "git clone https://github.com/ppradyoth/build-break-models-from-scratch\ncd build-break-models-from-scratch && pip install -e \".[dev]\"\nmake check LEVEL=01",
+          "Most AI security advice assumes you already know how a model works. Build & Break starts from a single neuron and ends with a full agent. You build each part, then break it with a real published attack.",
         points: [
-          "Five levels: tokenizer, embeddings and retrieval, attention, sampling, and installing then ablating a refusal direction.",
-          "Every attack is a published one, run against your own implementation. The test suite going green is the flag.",
-          "All five levels are also playable in the browser with no clone.",
+          "20 short levels in four worlds: neural networks, inside an LLM, how AI systems work, and defence.",
+          "Runs in your browser inside the CTF. No signup and no install.",
+          "Each world links to CTF missions to try next.",
         ],
         limit: "A learning course on small models, not a testing tool for your production system.",
-        links: [{ label: "Play in the browser", href: "https://ppradyoth.github.io/build-break-models-from-scratch/" }, gh("build-break-models-from-scratch")],
+        links: [{ label: "Start level 1", href: "https://knowyourai.live/ctf/build-break" }, gh("prompt-injection-ctf")],
       },
       {
         slug: "intent-drift-playbook",

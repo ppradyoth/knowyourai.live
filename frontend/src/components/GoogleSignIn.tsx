@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { GoogleAuthProvider, signInWithPopup } from "firebase/auth";
 import { auth } from "../firebase";
 
-export default function GoogleSignIn({ label }: { label: string }) {
+export default function GoogleSignIn({ label, to = "/dashboard" }: { label: string; to?: string }) {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const navigate = useNavigate();
@@ -13,7 +13,7 @@ export default function GoogleSignIn({ label }: { label: string }) {
     setLoading(true);
     try {
       await signInWithPopup(auth, new GoogleAuthProvider());
-      navigate("/dashboard");
+      navigate(to);
     } catch (err: any) {
       if (err.code !== "auth/popup-closed-by-user" && err.code !== "auth/cancelled-popup-request") {
         setError(err.message?.replace("Firebase: ", "") || "Google sign-in failed");

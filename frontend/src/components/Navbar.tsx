@@ -7,6 +7,7 @@ type NavGroup = { label: string; to: string; children: { to: string; label: stri
 const groups: NavGroup[] = [
   { label: "For developers", to: "/tools", children: [
     { to: "/tools", label: "Tools", hint: "Open-source scanners, benchmarks and labs" },
+    { to: "/trustmyrepo", label: "Trust My Repo", hint: "Grade a repo's AI agent setup" },
     { to: "/intentscan", label: "IntentScan", hint: "Probe a live endpoint for violations" },
     { to: "/enforce", label: "IntentEnforce", hint: "Intent policy in front of your model" },
     { to: "/assessment", label: "Assessment Intelligence", hint: "Plan tests from reports, rules and code" },
@@ -18,6 +19,7 @@ const groups: NavGroup[] = [
     { to: "/request", label: "Request an assessment", hint: "Tell us about your system" },
   ]},
   { label: "Research", to: "/case-studies", children: [
+    { to: "/answers", label: "Answers", hint: "AI security questions, answered plainly" },
     { to: "/case-studies", label: "Case studies", hint: "Findings in production AI systems" },
     { to: "/research", label: "Publications & open source", hint: "Papers and upstream fixes" },
     { to: "/blog", label: "Blog", hint: "Notes on AI security" },

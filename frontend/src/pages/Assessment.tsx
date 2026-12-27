@@ -211,7 +211,7 @@ export default function Assessment() {
   }
 
   return <>
-    <SEO title="Assessment Intelligence" description="Build an AI red-team assessment from your reports, knowledge base and source code. Review prioritized scenarios, source references and coverage gaps." path="/assessment" />
+    <SEO title="AI red team planner: turn context into tests" description="Build an AI red-team assessment from your reports, knowledge base and source code. Review prioritized scenarios, source references and coverage gaps." path="/assessment" />
     <section className="section gd-assessment-hero">
       <div><p className="eyebrow">Assessment Intelligence · Preview</p><h1>Your context.<br /><span>Your assessment.</span></h1><p className="section-description">Bring the reports, the rules and the code. Build a red-team plan around what your AI actually does.</p><div className="gd-assessment-actions"><a href="#assessment-workspace" className="button-primary">Build an assessment</a><button className="button-secondary" type="button" disabled={locked} onClick={showExample}>Explore a synthetic example</button></div></div>
       <div className="gd-assessment-map" aria-label="Assessment workflow"><div><span>01</span><strong>Reports + knowledge + code</strong><p>Evidence and intended behavior</p></div><div><span>02</span><strong>Boundaries + attack paths</strong><p>Priorities with source references</p></div><div><span>03</span><strong>Tests + controls + grading</strong><p>A plan ready for human review</p></div></div>

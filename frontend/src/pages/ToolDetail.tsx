@@ -2,6 +2,7 @@ import { Link, useParams } from "react-router-dom";
 import SEO from "../components/SEO";
 import CopyButton from "../components/CopyButton";
 import { toolStages, type Tool } from "../data/tools";
+import { brief, breadcrumb, SITE, toolTitles } from "../data/seo";
 import { getControls } from "../lib/content";
 import NotFound from "./NotFound";
 
@@ -46,13 +47,13 @@ export default function ToolDetail() {
   const tool = toolStages.flatMap((stage) => stage.tools).find((tool) => tool.slug === slug);
   if (!tool) return <NotFound />;
   const controls = getControls().filter((control) => control.meta.tools.includes(tool.slug));
-  const description = tool.problem.length > 155 ? `${tool.problem.slice(0, 152)}...` : tool.problem;
+  const description = brief(`${tool.pitch} ${tool.problem}`);
   return <>
-    <SEO title={tool.name} description={description} path={`/tools/${tool.slug}`} jsonLd={[{
+    <SEO title={toolTitles[tool.slug] ?? tool.name} description={description} path={`/tools/${tool.slug}`} jsonLd={[{
       "@context": "https://schema.org", "@type": "SoftwareApplication", name: tool.name,
-      description: tool.pitch, applicationCategory: "SecurityApplication", offers: { "@type": "Offer", price: 0 },
+      description: tool.pitch, url: `${SITE}/tools/${tool.slug}`, operatingSystem: "Any", applicationCategory: "SecurityApplication", offers: { "@type": "Offer", price: 0, priceCurrency: "USD" },
       ...(tool.license ? { license: tool.license } : {}),
-    }]} />
+    }, breadcrumb(["Tools", "/tools"], [tool.name, `/tools/${tool.slug}`])]} />
     <section className="section">
       <Link to="/tools">All tools</Link>
       <ToolSection tool={tool} />
