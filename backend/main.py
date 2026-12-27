@@ -64,7 +64,7 @@ def ctf(req: https_fn.Request) -> Response:
         return Response(status=404)
     origin = "https://prompt-injection-ctf--prompt-injection-ctf-2026.us-central1.hosted.app"
     url = httpx.URL(origin).copy_with(path=req.path, query=req.query_string)
-    forwarded = {"accept", "accept-language", "authorization", "content-type", "user-agent", "rsc", "next-router-state-tree", "next-router-prefetch", "next-router-segment-prefetch", "next-url", "if-none-match", "if-modified-since", "range", "x-forwarded-for"}
+    forwarded = {"accept", "accept-language", "authorization", "content-type", "user-agent", "rsc", "next-router-state-tree", "next-router-prefetch", "next-router-segment-prefetch", "next-url", "if-none-match", "if-modified-since", "range", "sec-fetch-site", "x-forwarded-for"}
     headers = {key: value for key, value in req.headers.items() if key.lower() in forwarded}
     headers["X-Forwarded-Host"] = "knowyourai.live"
     headers["X-Forwarded-Proto"] = "https"
